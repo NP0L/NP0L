@@ -174,3 +174,7 @@ The reconstruction performance is evaluated by comparing the original images wit
 ---
 
 **Note:** Forward diffusion is used during training, whereas reverse diffusion is used during inference to reconstruct images from compressed measurements.
+
+
+COMBINED test dataset 56mb =https://drive.google.com/file/d/1u-X-4rSOKJwEQqZ11AwGdZpjMWTjghmB/view?usp=sharing
+COMBINED train daatset 360mb=https://drive.google.com/file/d/1PsviC1gI3dKUKNuDPY3P5rURnfIYKcMP/view?usp=sharing
